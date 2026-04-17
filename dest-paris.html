@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Paris, France – Wanderlust</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+<style>
+.itinerary-day{background:var(--white);border-radius:14px;box-shadow:0 4px 20px rgba(0,0,0,0.07);margin-bottom:20px;overflow:hidden;display:grid;grid-template-columns:90px 1fr;}
+.day-num{background:var(--navy);color:var(--gold);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 10px;font-family:'Playfair Display',serif;}
+.day-num span:first-child{font-size:0.75rem;text-transform:uppercase;letter-spacing:1px;color:rgba(255,255,255,0.6);}
+.day-num span:last-child{font-size:2rem;font-weight:800;line-height:1;}
+.day-content{padding:20px 24px;}
+.day-content h4{color:var(--navy);margin-bottom:8px;font-size:1.05rem;}
+.day-content ul{list-style:none;margin:0;}
+.day-content li{color:var(--muted);font-size:0.9rem;padding:3px 0 3px 18px;position:relative;}
+.day-content li::before{content:'→';position:absolute;left:0;color:var(--teal);}
+.dest-hero-img{width:100%;height:420px;object-fit:cover;}
+.info-pill{display:inline-flex;align-items:center;gap:6px;background:var(--light);border-radius:30px;padding:7px 16px;font-size:0.85rem;font-weight:700;color:var(--navy);margin:4px;}
+.highlight-box{background:linear-gradient(135deg,var(--navy),#1a4a7a);border-radius:14px;padding:28px;color:var(--white);margin-bottom:30px;}
+.highlight-box h3{color:var(--gold);margin-bottom:16px;}
+.highlight-box ul{list-style:none;}
+.highlight-box li{padding:5px 0 5px 22px;position:relative;color:rgba(255,255,255,0.85);font-size:0.92rem;}
+.highlight-box li::before{content:'✦';position:absolute;left:0;color:var(--gold);}
+@media(max-width:600px){.itinerary-day{grid-template-columns:70px 1fr;}.day-num span:last-child{font-size:1.5rem;}}
+</style>
+</head>
+<body>
+<nav>
+<div class="nav-inner">
+<a class="brand" href="index.html"><i class="bi bi-compass"></i> Wanderlust</a>
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="destinations.html" class="active">Destinations</a>
+<a href="packages.html">Packages</a>
+<a href="services.html">Services</a>
+<a href="gallery.html">Gallery</a>
+<a href="reviews.html">Reviews</a>
+<a href="contact.html" class="book-btn">Book Now</a>
+</div>
+</div>
+</nav>
+
+<img src="https://images.unsplash.com/photo-1490114538077-0a7f8cb49891?w=1200&q=80" alt="Paris" class="dest-hero-img"/>
+
+<section class="section light" style="padding:40px 0 20px;">
+<div class="container">
+<a href="destinations.html" style="color:var(--muted);font-size:0.88rem;font-weight:600;"><i class="bi bi-arrow-left me-1"></i>Back to Destinations</a>
+<div style="margin-top:20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;">
+<div>
+<span class="sec-label">Europe · France</span>
+<h1 class="sec-title" style="text-align:left;font-size:2.4rem;">Paris, France</h1>
+<div style="display:flex;flex-wrap:wrap;margin-top:12px;">
+<span class="info-pill"><i class="bi bi-clock" style="color:var(--teal);"></i>4–6 Days</span>
+<span class="info-pill"><i class="bi bi-people" style="color:var(--teal);"></i>Couple / Solo / Family</span>
+<span class="info-pill"><i class="bi bi-star-fill" style="color:var(--gold);"></i>4.9 / 5</span>
+<span class="info-pill"><i class="bi bi-currency-rupee" style="color:var(--teal);"></i>From ₹90,000/person</span>
+</div>
+</div>
+<a href="contact.html" class="btn btn-primary" style="font-size:1rem;padding:13px 32px;">Book This Trip <i class="bi bi-arrow-right ms-1"></i></a>
+</div>
+</div>
+</section>
+
+<section class="section" style="padding:40px 0;">
+<div class="container" style="display:grid;grid-template-columns:1fr 320px;gap:30px;align-items:start;">
+<div>
+<h2 class="sec-title" style="text-align:left;margin-bottom:16px;">About Paris</h2>
+<p style="color:var(--muted);line-height:1.8;margin-bottom:20px;">Paris — the City of Light — is an eternal destination that has captivated travellers for centuries. With its world-famous landmarks, legendary cuisine, haute couture fashion, and unrivalled art scene, Paris is a city that rewards every type of visitor.</p>
+<p style="color:var(--muted);line-height:1.8;margin-bottom:30px;">From sipping coffee at a sidewalk café while the Eiffel Tower twinkles in the distance to exploring the Louvre's priceless treasures, Paris is a once-in-a-lifetime experience that demands to be repeated.</p>
+
+<h2 class="sec-title" style="text-align:left;margin-bottom:20px;">5-Day Detailed Itinerary</h2>
+
+<div class="itinerary-day">
+<div class="day-num"><span>Day</span><span>1</span></div>
+<div class="day-content">
+<h4>Arrival & Eiffel Tower</h4>
+<ul>
+<li>Arrive at Charles de Gaulle; transfer to hotel in the 7th or 8th arrondissement</li>
+<li>Afternoon: Walk to the Eiffel Tower and Champ de Mars gardens</li>
+<li>Evening: Seine River dinner cruise with panoramic views</li>
+<li>Night: Eiffel Tower light show at 10 PM</li>
+</ul>
+</div>
+</div>
+
+<div class="itinerary-day">
+<div class="day-num"><span>Day</span><span>2</span></div>
+<div class="day-content">
+<h4>The Louvre & Marais District</h4>
+<ul>
+<li>Morning: Louvre Museum — Mona Lisa, Venus de Milo (2–3 hours)</li>
+<li>Lunch: Café Marly overlooking the Louvre pyramid</li>
+<li>Afternoon: Explore the historic Marais district</li>
+<li>Visit Place des Vosges — Paris's oldest square</li>
+<li>Evening: Dinner at a traditional French brasserie</li>
+</ul>
+</div>
+</div>
+
+<div class="itinerary-day">
+<div class="day-num"><span>Day</span><span>3</span></div>
+<div class="day-content">
+<h4>Montmartre & Sacré-Cœur</h4>
+<ul>
+<li>Morning: Climb to Sacré-Cœur Basilica for citywide views</li>
+<li>Explore Montmartre village — artist studios, cafés, Place du Tertre</li>
+<li>Afternoon: Musée d'Orsay — impressionist masterpieces</li>
+<li>Visit Saint-Germain-des-Prés — literary cafés and boutiques</li>
+<li>Evening: Moulin Rouge cabaret show (optional)</li>
+</ul>
+</div>
+</div>
+
+<div class="itinerary-day">
+<div class="day-num"><span>Day</span><span>4</span></div>
+<div class="day-content">
+<h4>Versailles Day Trip</h4>
+<ul>
+<li>Full-day excursion to Palace of Versailles (45 min by RER)</li>
+<li>Tour the Hall of Mirrors, royal apartments</li>
+<li>Stroll through the magnificent French formal gardens</li>
+<li>Visit the Grand Trianon and Marie Antoinette's hamlet</li>
+<li>Evening: return to Paris; dinner in the Latin Quarter</li>
+</ul>
+</div>
+</div>
+
+<div class="itinerary-day">
+<div class="day-num"><span>Day</span><span>5</span></div>
+<div class="day-content">
+<h4>Shopping, Cafés & Departure</h4>
+<ul>
+<li>Morning: Champs-Élysées shopping and Arc de Triomphe visit</li>
+<li>Lunch at a classic Parisian café with croissants and café au lait</li>
+<li>Galeries Lafayette — luxury department store</li>
+<li>Afternoon: Transfer to airport for departure</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div>
+<div class="highlight-box">
+<h3>Trip Highlights</h3>
+<ul>
+<li>Eiffel Tower light show & Seine cruise</li>
+<li>Louvre Museum private guided tour</li>
+<li>Versailles palace & gardens</li>
+<li>Montmartre artist village walk</li>
+<li>Moulin Rouge cabaret experience</li>
+<li>Classic Parisian café-hopping</li>
+</ul>
+</div>
+<div class="card" style="margin-bottom:20px;">
+<div class="card-body">
+<h4 style="margin-bottom:14px;">What's Included</h4>
+<ul style="list-style:none;">
+<li style="padding:5px 0;border-bottom:1px solid var(--light);color:var(--muted);font-size:0.88rem;"><i class="bi bi-check-circle-fill me-2" style="color:var(--teal);"></i>Return flights from India</li>
+<li style="padding:5px 0;border-bottom:1px solid var(--light);color:var(--muted);font-size:0.88rem;"><i class="bi bi-check-circle-fill me-2" style="color:var(--teal);"></i>4 nights boutique hotel</li>
+<li style="padding:5px 0;border-bottom:1px solid var(--light);color:var(--muted);font-size:0.88rem;"><i class="bi bi-check-circle-fill me-2" style="color:var(--teal);"></i>Daily breakfast</li>
+<li style="padding:5px 0;border-bottom:1px solid var(--light);color:var(--muted);font-size:0.88rem;"><i class="bi bi-check-circle-fill me-2" style="color:var(--teal);"></i>Seine dinner cruise</li>
+<li style="padding:5px 0;border-bottom:1px solid var(--light);color:var(--muted);font-size:0.88rem;"><i class="bi bi-check-circle-fill me-2" style="color:var(--teal);"></i>Versailles day trip + guide</li>
+<li style="padding:5px 0;color:var(--muted);font-size:0.88rem;"><i class="bi bi-check-circle-fill me-2" style="color:var(--teal);"></i>Airport transfers</li>
+</ul>
+</div>
+</div>
+<div class="card">
+<div class="card-body">
+<h4 style="margin-bottom:8px;">Best Time to Visit</h4>
+<p style="font-size:0.88rem;">April–June (spring) and September–October (autumn) are ideal. Summer (July–August) is busy but vibrant.</p>
+<h4 style="margin:14px 0 8px;">Climate</h4>
+<p style="font-size:0.88rem;">Temperate oceanic. Spring/autumn are mild (15–22°C). Summers are warm (25–30°C). Winters are cool (3–10°C).</p>
+</div>
+</div>
+<div style="margin-top:20px;text-align:center;">
+<a href="contact.html" class="btn btn-primary" style="width:100%;padding:14px;">Book Paris Trip – From ₹90,000</a>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="footer-inner">
+<div>
+<div class="f-brand"><i class="bi bi-compass"></i> Wanderlust</div>
+<p class="f-desc">We craft extraordinary travel experiences for curious souls.</p>
+<div class="socials">
+<a href="#" class="s-link"><i class="bi bi-facebook"></i></a>
+<a href="#" class="s-link"><i class="bi bi-instagram"></i></a>
+<a href="#" class="s-link"><i class="bi bi-twitter-x"></i></a>
+<a href="#" class="s-link"><i class="bi bi-youtube"></i></a>
+</div>
+</div>
+<div>
+<p class="f-head">Quick Links</p>
+<ul class="f-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="packages.html">Packages</a></li>
+</ul>
+</div>
+<div>
+<p class="f-head">Services</p>
+<ul class="f-links">
+<li><a href="services.html">Flight Booking</a></li>
+<li><a href="services.html">Hotel Stays</a></li>
+<li><a href="services.html">Guided Tours</a></li>
+<li><a href="services.html">Visa Help</a></li>
+</ul>
+</div>
+<div>
+<p class="f-head">Contact Us</p>
+<p style="color:rgba(255,255,255,0.5);font-size:0.88rem;line-height:1.85;">
+<i class="bi bi-geo-alt-fill" style="color:var(--gold);"></i> Annanagar East, Chennai, TN 600102<br>
+<i class="bi bi-telephone-fill" style="color:var(--gold);"></i> +91 98765 43210<br>
+<i class="bi bi-envelope-fill" style="color:var(--gold);"></i> hello@wanderlust.travel
+</p>
+</div>
+</div>
+<div class="f-bottom">
+<span>© 2007 Wanderlust Travel Agency. All rights reserved.</span>
+<span><a href="#">Privacy</a> &nbsp;·&nbsp; <a href="#">Terms</a></span>
+</div>
+</footer>
+</body>
+</html>

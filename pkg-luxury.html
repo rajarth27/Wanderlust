@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Luxury Getaway Package – Wanderlust</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+<style>
+.itinerary-day{background:var(--white);border-radius:14px;box-shadow:0 4px 20px rgba(0,0,0,0.07);margin-bottom:20px;overflow:hidden;display:grid;grid-template-columns:90px 1fr;}
+.day-num{background:linear-gradient(135deg,var(--gold),#f0c060);color:var(--navy);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 10px;font-family:'Playfair Display',serif;}
+.day-num span:first-child{font-size:0.75rem;text-transform:uppercase;letter-spacing:1px;color:rgba(10,35,66,0.65);}
+.day-num span:last-child{font-size:2rem;font-weight:800;line-height:1;}
+.day-content{padding:20px 24px;}
+.day-content h4{color:var(--navy);margin-bottom:8px;font-size:1.05rem;}
+.day-content ul{list-style:none;margin:0;}
+.day-content li{color:var(--muted);font-size:0.9rem;padding:3px 0 3px 18px;position:relative;}
+.day-content li::before{content:'→';position:absolute;left:0;color:var(--gold);}
+.pkg-hero-img{width:100%;height:380px;object-fit:cover;}
+.info-pill{display:inline-flex;align-items:center;gap:6px;background:var(--light);border-radius:30px;padding:7px 16px;font-size:0.85rem;font-weight:700;color:var(--navy);margin:4px;}
+.highlight-box{background:linear-gradient(135deg,#1a1a1a,#2a2a2a);border-radius:14px;padding:28px;color:var(--white);margin-bottom:30px;border:1px solid rgba(232,168,56,0.3);}
+.highlight-box h3{color:var(--gold);margin-bottom:16px;}
+.highlight-box ul{list-style:none;}
+.highlight-box li{padding:5px 0 5px 22px;position:relative;color:rgba(255,255,255,0.9);font-size:0.92rem;}
+.highlight-box li::before{content:'★';position:absolute;left:0;color:var(--gold);}
+@media(max-width:600px){.itinerary-day{grid-template-columns:70px 1fr;}.day-num span:last-child{font-size:1.5rem;}}
+</style>
+</head>
+<body>
+<nav>
+<div class="nav-inner">
+<a class="brand" href="index.html"><i class="bi bi-compass"></i> Wanderlust</a>
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="destinations.html">Destinations</a>
+<a href="packages.html" class="active">Packages</a>
+<a href="services.html">Services</a>
+<a href="gallery.html">Gallery</a>
+<a href="reviews.html">Reviews</a>
+<a href="contact.html" class="book-btn">Book Now</a>
+</div>
+</div>
+</nav>
+
+<img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&q=80" alt="Luxury Getaway" class="pkg-hero-img"/>
+
+<section class="section light" style="padding:40px 0 20px;">
+<div class="container">
+<a href="packages.html" style="color:var(--muted);font-size:0.88rem;font-weight:600;"><i class="bi bi-arrow-left me-1"></i>Back to Packages</a>
+<div style="margin-top:20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;">
+<div>
+<span class="sec-label">Premium Luxury Package</span>
+<h1 class="sec-title" style="text-align:left;font-size:2.4rem;">Luxury Getaway</h1>
+<div style="display:flex;flex-wrap:wrap;margin-top:12px;">
+<span class="info-pill"><i class="bi bi-moon" style="color:var(--teal);"></i>12 Days / 11 Nights</span>
+<span class="info-pill"><i class="bi bi-people" style="color:var(--teal);"></i>Couple / Honeymoon / VIP</span>
+<span class="info-pill"><i class="bi bi-building" style="color:var(--teal);"></i>5-Star Resorts</span>
+<span class="info-pill"><i class="bi bi-currency-rupee" style="color:var(--gold);"></i>₹1,80,000 / person</span>
+</div>
+</div>
+<a href="contact.html" class="btn btn-primary" style="font-size:1rem;padding:13px 32px;">Book This Package <i class="bi bi-arrow-right ms-1"></i></a>
+</div>
+</div>
+</section>
+
+<section class="section" style="padding:40px 0;">
+<div class="container" style="display:grid;grid-template-columns:1fr 320px;gap:30px;align-items:start;">
+<div>
+<h2 class="sec-title" style="text-align:left;margin-bottom:16px;">About This Package</h2>
+<p style="color:var(--muted);line-height:1.8;margin-bottom:20px;">The Luxury Getaway is our crown jewel — a 12-day, all-inclusive experience that sets the gold standard for travel. Business class flights, 5-star resort stays, a personal concierge, private guided experiences, and spa access combine to create a journey of total indulgence.</p>
+<p style="color:var(--muted);line-height:1.8;margin-bottom:30px;">This package is available for destinations such as the Maldives, French Polynesia, Seychelles, Amalfi Coast, and Santorini. The sample itinerary below covers a stunning Amalfi Coast and Rome combination in Italy.</p>
+
+<h2 class="sec-title" style="text-align:left;margin-bottom:20px;">Sample 12-Day Itinerary (Italy – Amalfi & Rome)</h2>
+
+<div class="itinerary-day">
+<div class="day-num"><span>Day</span><span>1</span></div>
+<div class="day-content">
+<h4>Arrival in Rome – Luxury Welcome</h4>
+<ul>
+<li>Business class arrival at Rome Fiumicino; private car transfer</li>
+<li>Check-in at 5-star hotel near the Spanish Steps</li>
+<li>Welcome amenity: champagne, flowers, fruit basket</li>
+<li>Evening: Private Rome at Night walking tour</li>
+<li>Dinner at a Michelin-starred Roman restaurant</li>
+</ul>
+</div>
+</div>
+
+<div class="itinerary-day">
+<div class="day-num"><span>Day</span><span>2</span></div>
+<div class="day-content">
+<h4>Vatican & Ancient Rome (Private Tour)</h4>
+<ul>
+<li>Skip-the-line private Vatican tour: Sistine Chapel, St. Peter's Basilica</li>
+<li>Exclusive early morning entry before public opening</li>
+<li>Afternoon: Colosseum, Roman Forum, Palatine Hill (private guide)</li>
+<li>Trevi Fountain at dusk</li>
+<li>Dinner: rooftop restaurant overlooking ancient Rome</li>
+</ul>
+</div>
+</div>
+
+<div class="itinerary-day">
+<div class="day-num"><span>Day</span><span>3</span></div>
+<div class="day-content">
+<h4>Rome Gastronomy & Leisure</h4>
+<ul>
+<li>Private Italian cooking class with a Roman chef</li>
+<li>Lunch: your own hand-made pasta and tiramisu</li>
+<li>Afternoon: Borghese Gallery — Bernini sculptures, Caravaggio paintings</li>
+<li>Evening: Gelato tasting tour in Trastevere</li>
+</ul>
+</div>
+</div>
+
+<div class="itinerary-day">
+<div class="day-num"><span>Day</span><span>4</span></div>
+<div class="day-content">
+<h4>Transfer to Amalfi Coast – Positano</h4>
+<ul>
+<li>Private scenic drive from Rome to Positano (3.5 hrs)</li>
+<li>Check-in to 5-star cliffside hotel in Positano with sea views</li>
+<li>Afternoon: Explore Positano's pastel-coloured terraced streets</li>
+<li>Evening: Sunset aperitivo on the terrace</li>
+<li>Dinner at Il San Pietro — sea-view fine dining</li>
+</ul>
+</div>
+</div>
+
+<div class="itinerary-day">
+<div class="day-num"><span>Day</span><span>5</span></div>
+<div class="day-content">
+<h4>Amalfi Town & Ravello</h4>
+<ul>
+<li>Private boat transfer to Amalfi town</li>
+<li>Visit the Cathedral of Sant'Andrea — medieval masterpiece</li>
+<li>Drive up to Ravello — hilltop village above the coast</li>
+<li>Villa Rufolo gardens with breathtaking sea panoramas</li>
+<li>Concert at Villa Rufolo (if season allows)</li>
+</ul>
+</div>
+</div>
+
+<div class="itinerary-day">
+<div class="day-num"><span>Day</span><span>6</span></div>
+<div class="day-content">
+<h4>Private Boat Charter</h4>
+<ul>
+<li>Full-day private boat charter along the coast</li>
+<li>Swim in the Grotta Emeralda (Emerald Grotto)</li>
+<li>Visit Li Galli islands — private islets</li>
+<li>Onboard gourmet lunch with local wines</li>
+<li>Snorkelling at secluded coves</li>
+</ul>
+</div>
+</div>
+
+<div class="itinerary-day">
+<div class="day-num"><span>Day</span><span>7</span></div>
+<div class="day-content">
+<h4>Spa Day & Wellness</h4>
+<ul>
+<li>Full-day hotel spa experience: couples' massage, thermal pools, sauna</li>
+<li>Afternoon: Path of the Gods hiking trail (gentle walk, stunning views)</li>
+<li>Private yoga session at sunset on the terrace</li>
+<li>Champagne dinner by the sea</li>
+</ul>
+</div>
+</div>
+
+<div class="itinerary-day">
+<div class="day-num"><span>Day</span><span>8</span></div>
+<div class="day-content">
+<h4>Capri Island Day Trip</h4>
+<ul>
+<li>Private speedboat to Capri island</li>
+<li>Blue Grotto sea cave visit</li>
+<li>Funicular to Capri town — designer boutiques and limoncello</li>
+<li>Villa Jovis — Emperor Tiberius's cliffside ruins</li>
+<li>Return to Positano for evening</li>
+</ul>
+</div>
+</div>
+
+<div class="itinerary-day">
+<div class="day-num"><span>Day</span><span>9</span></div>
+<div class="day-content">
+<h4>Pompeii & Mount Vesuvius</h4>
+<ul>
+<li>Private guided tour of Pompeii — the ancient Roman city frozen in time</li>
+<li>Afternoon: Hike to the crater of Mount Vesuvius</li>
+<li>Panoramic views over the Bay of Naples</li>
+<li>Return to Positano for a farewell dinner</li>
+</ul>
+</div>
+</div>
+
+<div class="itinerary-day">
+<div class="day-num"><span>Day</span><span>10</span></div>
+<div class="day-content">
+<h4>Naples Food Tour & Leisure</h4>
+<ul>
+<li>Morning: Authentic Neapolitan pizza masterclass</li>
+<li>Tour the Spaccanapoli – Naples' vibrant historic street</li>
+<li>Visit the National Archaeological Museum (Pompeii artefacts)</li>
+<li>Evening: Last sunset at Positano</li>
+</ul>
+</div>
+</div>
+
+<div class="itinerary-day">
+<div class="day-num"><span>Day</span><span>11</span></div>
+<div class="day-content">
+<h4>Return to Rome – Farewell</h4>
+<ul>
+<li>Private transfer back to Rome</li>
+<li>Afternoon: Shopping on Via Condotti — luxury fashion district</li>
+<li>Evening: Private candlelit farewell dinner with Roman views</li>
+<li>Overnight at Rome 5-star hotel</li>
+</ul>
+</div>
+</div>
+
+<div class="itinerary-day">
+<div class="day-num"><span>Day</span><span>12</span></div>
+<div class="day-content">
+<h4>Departure – Business Class</h4>
+<ul>
+<li>Leisurely breakfast at the hotel</li>
+<li>Private car to Rome Fiumicino Airport</li>
+<li>Business class lounge access</li>
+<li>Departure flight back to India</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div>
+<div class="highlight-box">
+<h3>Premium Inclusions</h3>
+<ul>
+<li>Business class flights (both ways)</li>
+<li>11 nights 5-star resort stay</li>
+<li>All meals + premium dining</li>
+<li>Spa & full wellness access</li>
+<li>Personal travel concierge</li>
+<li>Private guided tours throughout</li>
+<li>Full travel insurance</li>
+<li>Private airport transfers</li>
+</ul>
+</div>
+<div class="card" style="margin-bottom:20px;">
+<div class="card-body">
+<h4 style="margin-bottom:14px;color:var(--navy);">Package Pricing</h4>
+<div style="font-size:2rem;font-weight:800;font-family:'Playfair Display',serif;color:var(--navy);">₹1,80,000<span style="font-size:1rem;font-weight:400;color:var(--muted);font-family:'Nunito',sans-serif;"> / person</span></div>
+<p style="color:var(--muted);font-size:0.85rem;margin:8px 0 16px;">Based on double occupancy. Single supplement: +₹25,000</p>
+<a href="contact.html" class="btn btn-primary" style="width:100%;padding:12px;text-align:center;display:block;">Book Now</a>
+</div>
+</div>
+<div class="card">
+<div class="card-body">
+<h4 style="margin-bottom:12px;font-size:0.95rem;">Not Included</h4>
+<ul style="list-style:none;">
+<li style="padding:4px 0;color:var(--muted);font-size:0.86rem;"><i class="bi bi-x-circle me-2" style="color:#dc3545;"></i>Visa fees</li>
+<li style="padding:4px 0;color:var(--muted);font-size:0.86rem;"><i class="bi bi-x-circle me-2" style="color:#dc3545;"></i>Personal purchases & shopping</li>
+<li style="padding:4px 0;color:var(--muted);font-size:0.86rem;"><i class="bi bi-x-circle me-2" style="color:#dc3545;"></i>Gratuities & tips</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="footer-inner">
+<div>
+<div class="f-brand"><i class="bi bi-compass"></i> Wanderlust</div>
+<p class="f-desc">We craft extraordinary travel experiences for curious souls.</p>
+<div class="socials">
+<a href="#" class="s-link"><i class="bi bi-facebook"></i></a>
+<a href="#" class="s-link"><i class="bi bi-instagram"></i></a>
+<a href="#" class="s-link"><i class="bi bi-twitter-x"></i></a>
+<a href="#" class="s-link"><i class="bi bi-youtube"></i></a>
+</div>
+</div>
+<div>
+<p class="f-head">Quick Links</p>
+<ul class="f-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="packages.html">Packages</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+</ul>
+</div>
+<div>
+<p class="f-head">Services</p>
+<ul class="f-links">
+<li><a href="services.html">Flight Booking</a></li>
+<li><a href="services.html">Hotel Stays</a></li>
+<li><a href="services.html">Guided Tours</a></li>
+<li><a href="services.html">Visa Help</a></li>
+</ul>
+</div>
+<div>
+<p class="f-head">Contact Us</p>
+<p style="color:rgba(255,255,255,0.5);font-size:0.88rem;line-height:1.85;">
+<i class="bi bi-geo-alt-fill" style="color:var(--gold);"></i> Annanagar East, Chennai, TN 600102<br>
+<i class="bi bi-telephone-fill" style="color:var(--gold);"></i> +91 98765 43210<br>
+<i class="bi bi-envelope-fill" style="color:var(--gold);"></i> hello@wanderlust.travel
+</p>
+</div>
+</div>
+<div class="f-bottom">
+<span>© 2007 Wanderlust Travel Agency. All rights reserved.</span>
+<span><a href="#">Privacy</a> &nbsp;·&nbsp; <a href="#">Terms</a></span>
+</div>
+</footer>
+</body>
+</html>

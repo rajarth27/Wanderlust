@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Santorini, Greece – Wanderlust</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+<style>
+.itinerary-day{background:var(--white);border-radius:14px;box-shadow:0 4px 20px rgba(0,0,0,0.07);margin-bottom:20px;overflow:hidden;display:grid;grid-template-columns:90px 1fr;}
+.day-num{background:var(--navy);color:var(--gold);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 10px;font-family:'Playfair Display',serif;}
+.day-num span:first-child{font-size:0.75rem;text-transform:uppercase;letter-spacing:1px;color:rgba(255,255,255,0.6);}
+.day-num span:last-child{font-size:2rem;font-weight:800;line-height:1;}
+.day-content{padding:20px 24px;}
+.day-content h4{color:var(--navy);margin-bottom:8px;font-size:1.05rem;}
+.day-content ul{list-style:none;margin:0;}
+.day-content li{color:var(--muted);font-size:0.9rem;padding:3px 0 3px 18px;position:relative;}
+.day-content li::before{content:'→';position:absolute;left:0;color:var(--teal);}
+.dest-hero-img{width:100%;height:420px;object-fit:cover;border-radius:0;}
+.info-pill{display:inline-flex;align-items:center;gap:6px;background:var(--light);border-radius:30px;padding:7px 16px;font-size:0.85rem;font-weight:700;color:var(--navy);margin:4px;}
+.highlight-box{background:linear-gradient(135deg,var(--navy),#1a4a7a);border-radius:14px;padding:28px;color:var(--white);margin-bottom:30px;}
+.highlight-box h3{color:var(--gold);margin-bottom:16px;}
+.highlight-box ul{list-style:none;}
+.highlight-box li{padding:5px 0 5px 22px;position:relative;color:rgba(255,255,255,0.85);font-size:0.92rem;}
+.highlight-box li::before{content:'✦';position:absolute;left:0;color:var(--gold);}
+@media(max-width:600px){.itinerary-day{grid-template-columns:70px 1fr;}.day-num span:last-child{font-size:1.5rem;}}
+</style>
+</head>
+<body>
+<nav>
+<div class="nav-inner">
+<a class="brand" href="index.html"><i class="bi bi-compass"></i> Wanderlust</a>
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="destinations.html" class="active">Destinations</a>
+<a href="packages.html">Packages</a>
+<a href="services.html">Services</a>
+<a href="gallery.html">Gallery</a>
+<a href="reviews.html">Reviews</a>
+<a href="contact.html" class="book-btn">Book Now</a>
+</div>
+</div>
+</nav>
+
+<img src="https://images.unsplash.com/photo-1517935706615-2717063c2225?w=1200&q=80" alt="Santorini" class="dest-hero-img"/>
+
+<section class="section light" style="padding:40px 0 20px;">
+<div class="container">
+<a href="destinations.html" style="color:var(--muted);font-size:0.88rem;font-weight:600;"><i class="bi bi-arrow-left me-1"></i>Back to Destinations</a>
+<div style="margin-top:20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;">
+<div>
+<span class="sec-label">Europe · Greece</span>
+<h1 class="sec-title" style="text-align:left;font-size:2.4rem;">Santorini, Greece</h1>
+<div style="display:flex;flex-wrap:wrap;margin-top:12px;">
+<span class="info-pill"><i class="bi bi-clock" style="color:var(--teal);"></i>5–7 Days</span>
+<span class="info-pill"><i class="bi bi-people" style="color:var(--teal);"></i>Solo / Couple / Group</span>
+<span class="info-pill"><i class="bi bi-star-fill" style="color:var(--gold);"></i>4.9 / 5</span>
+<span class="info-pill"><i class="bi bi-currency-rupee" style="color:var(--teal);"></i>From ₹85,000/person</span>
+</div>
+</div>
+<a href="contact.html" class="btn btn-primary" style="font-size:1rem;padding:13px 32px;">Book This Trip <i class="bi bi-arrow-right ms-1"></i></a>
+</div>
+</div>
+</section>
+
+<section class="section" style="padding:40px 0;">
+<div class="container" style="display:grid;grid-template-columns:1fr 320px;gap:30px;align-items:start;">
+<div>
+<h2 class="sec-title" style="text-align:left;margin-bottom:16px;">About Santorini</h2>
+<p style="color:var(--muted);line-height:1.8;margin-bottom:20px;">Santorini is one of the most iconic destinations in the world — a crescent-shaped volcanic island perched dramatically in the Aegean Sea. Famous for its whitewashed buildings with vivid blue domes, breathtaking sunsets over the caldera, and world-class cuisine, it is the ultimate romantic and cultural getaway.</p>
+<p style="color:var(--muted);line-height:1.8;margin-bottom:30px;">From wine-tasting at volcanic vineyards to swimming in black-sand beaches and exploring 3,500-year-old ruins at Akrotiri, Santorini offers an unmatched blend of history, beauty, and indulgence.</p>
+
+<h2 class="sec-title" style="text-align:left;margin-bottom:20px;">6-Day Detailed Itinerary</h2>
+
+<div class="itinerary-day">
+<div class="day-num"><span>Day</span><span>1</span></div>
+<div class="day-content">
+<h4>Arrival in Fira – Settle & Explore</h4>
+<ul>
+<li>Arrive at Santorini (JTR) Airport; transfer to hotel in Fira</li>
+<li>Check-in to your caldera-view hotel</li>
+<li>Stroll along the Fira cliff-top promenade</li>
+<li>Welcome dinner at a caldera-view restaurant</li>
+<li>Optional: sunset walk to Firostefani</li>
+</ul>
+</div>
+</div>
+
+<div class="itinerary-day">
+<div class="day-num"><span>Day</span><span>2</span></div>
+<div class="day-content">
+<h4>Oia Village & Iconic Sunset</h4>
+<ul>
+<li>Morning: Explore the narrow lanes of Oia village</li>
+<li>Visit the Maritime Museum of Oia</li>
+<li>Lunch at a local taverna — try fresh grilled octopus</li>
+<li>Afternoon: Shopping for local ceramics and art</li>
+<li>Evening: Watch the famous Oia sunset from the castle ruins</li>
+</ul>
+</div>
+</div>
+
+<div class="itinerary-day">
+<div class="day-num"><span>Day</span><span>3</span></div>
+<div class="day-content">
+<h4>Ancient Akrotiri & Red Beach</h4>
+<ul>
+<li>Morning: Guided tour of Akrotiri Minoan ruins (Bronze Age city)</li>
+<li>Visit the Red Beach — dramatic red volcanic cliffs</li>
+<li>Afternoon swim at White Beach or Mesa Pigadia</li>
+<li>Evening: Sunset dinner in Akrotiri village</li>
+</ul>
+</div>
+</div>
+
+<div class="itinerary-day">
+<div class="day-num"><span>Day</span><span>4</span></div>
+<div class="day-content">
+<h4>Caldera Sailing Cruise</h4>
+<ul>
+<li>Full-day catamaran cruise around the caldera</li>
+<li>Swim at the hot springs near Nea Kameni volcano</li>
+<li>Snorkelling at the White and Red beaches from the sea</li>
+<li>Onboard BBQ lunch with local wines</li>
+<li>Sunset return with live music on deck</li>
+</ul>
+</div>
+</div>
+
+<div class="itinerary-day">
+<div class="day-num"><span>Day</span><span>5</span></div>
+<div class="day-content">
+<h4>Wine Tasting & Pyrgos Village</h4>
+<ul>
+<li>Morning: Visit Santo Wines or Venetsanos Winery for Assyrtiko tasting</li>
+<li>Explore the medieval village of Pyrgos — highest point on the island</li>
+<li>Afternoon: Relax at Kamari or Perissa black-sand beach</li>
+<li>Evening: Cooking class with local chef (optional add-on)</li>
+</ul>
+</div>
+</div>
+
+<div class="itinerary-day">
+<div class="day-num"><span>Day</span><span>6</span></div>
+<div class="day-content">
+<h4>Leisure Day & Departure</h4>
+<ul>
+<li>Morning: Final café breakfast with caldera views</li>
+<li>Last-minute souvenir shopping in Fira</li>
+<li>Optional spa session at the hotel</li>
+<li>Afternoon: Transfer to airport for departure</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div>
+<div class="highlight-box">
+<h3>Trip Highlights</h3>
+<ul>
+<li>Iconic caldera sunset views from Oia</li>
+<li>Catamaran cruise with hot spring swim</li>
+<li>Ancient Akrotiri archaeological site</li>
+<li>Volcanic wine tasting experience</li>
+<li>Red & Black sand beach visits</li>
+<li>Traditional Cycladic village walks</li>
+</ul>
+</div>
+<div class="card" style="margin-bottom:20px;">
+<div class="card-body">
+<h4 style="margin-bottom:14px;">What's Included</h4>
+<ul style="list-style:none;">
+<li style="padding:5px 0;border-bottom:1px solid var(--light);color:var(--muted);font-size:0.88rem;"><i class="bi bi-check-circle-fill me-2" style="color:var(--teal);"></i>Return flights from India</li>
+<li style="padding:5px 0;border-bottom:1px solid var(--light);color:var(--muted);font-size:0.88rem;"><i class="bi bi-check-circle-fill me-2" style="color:var(--teal);"></i>5 nights caldera-view hotel</li>
+<li style="padding:5px 0;border-bottom:1px solid var(--light);color:var(--muted);font-size:0.88rem;"><i class="bi bi-check-circle-fill me-2" style="color:var(--teal);"></i>Daily breakfast</li>
+<li style="padding:5px 0;border-bottom:1px solid var(--light);color:var(--muted);font-size:0.88rem;"><i class="bi bi-check-circle-fill me-2" style="color:var(--teal);"></i>Catamaran cruise with BBQ</li>
+<li style="padding:5px 0;border-bottom:1px solid var(--light);color:var(--muted);font-size:0.88rem;"><i class="bi bi-check-circle-fill me-2" style="color:var(--teal);"></i>Akrotiri guided tour</li>
+<li style="padding:5px 0;color:var(--muted);font-size:0.88rem;"><i class="bi bi-check-circle-fill me-2" style="color:var(--teal);"></i>Airport transfers</li>
+</ul>
+</div>
+</div>
+<div class="card">
+<div class="card-body">
+<h4 style="margin-bottom:8px;">Best Time to Visit</h4>
+<p style="font-size:0.88rem;">April–June and September–October for mild weather and fewer crowds. July–August is peak season — warm but busy.</p>
+<h4 style="margin:14px 0 8px;">Climate</h4>
+<p style="font-size:0.88rem;">Mediterranean. Summers are warm (25–32°C), winters are mild (10–15°C). Very little rainfall May–October.</p>
+</div>
+</div>
+<div style="margin-top:20px;text-align:center;">
+<a href="contact.html" class="btn btn-primary" style="width:100%;padding:14px;">Book Santorini Trip – From ₹85,000</a>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="footer-inner">
+<div>
+<div class="f-brand"><i class="bi bi-compass"></i> Wanderlust</div>
+<p class="f-desc">We craft extraordinary travel experiences for curious souls.</p>
+<div class="socials">
+<a href="#" class="s-link"><i class="bi bi-facebook"></i></a>
+<a href="#" class="s-link"><i class="bi bi-instagram"></i></a>
+<a href="#" class="s-link"><i class="bi bi-twitter-x"></i></a>
+<a href="#" class="s-link"><i class="bi bi-youtube"></i></a>
+</div>
+</div>
+<div>
+<p class="f-head">Quick Links</p>
+<ul class="f-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="packages.html">Packages</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+</ul>
+</div>
+<div>
+<p class="f-head">Services</p>
+<ul class="f-links">
+<li><a href="services.html">Flight Booking</a></li>
+<li><a href="services.html">Hotel Stays</a></li>
+<li><a href="services.html">Guided Tours</a></li>
+<li><a href="services.html">Visa Help</a></li>
+</ul>
+</div>
+<div>
+<p class="f-head">Contact Us</p>
+<p style="color:rgba(255,255,255,0.5);font-size:0.88rem;line-height:1.85;">
+<i class="bi bi-geo-alt-fill" style="color:var(--gold);"></i> Annanagar East, Chennai, TN 600102<br>
+<i class="bi bi-telephone-fill" style="color:var(--gold);"></i> +91 98765 43210<br>
+<i class="bi bi-envelope-fill" style="color:var(--gold);"></i> hello@wanderlust.travel
+</p>
+</div>
+</div>
+<div class="f-bottom">
+<span>© 2007 Wanderlust Travel Agency. All rights reserved.</span>
+<span><a href="#">Privacy</a> &nbsp;·&nbsp; <a href="#">Terms</a></span>
+</div>
+</footer>
+</body>
+</html>

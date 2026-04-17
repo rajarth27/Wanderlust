@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Book Now-Wanderlust</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<nav>
+<div class="nav-inner">
+<a class="brand" href="index.html"><i class="bi bi-compass"></i> Wanderlust</a>
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="destinations.html">Destinations</a>
+<a href="packages.html">Packages</a>
+<a href="services.html">Services</a>
+<a href="gallery.html">Gallery</a>
+<a href="reviews.html">Reviews</a>
+<a href="contact.html" class="book-btn active">Book Now</a>
+</div>
+</div>
+</nav>
+<div class="page-hero">
+<h1>Book Your Dream Trip</h1>
+<p>Fill in the form and our travel experts will get back to you within 24 hours</p>
+</div>
+<section class="section">
+<div class="container">
+<div style="display:grid;grid-template-columns:1fr 1.8fr;gap:28px;align-items:start;">
+<div class="contact-box">
+<h3>Get in Touch</h3>
+<p>We'd love to help plan your perfect holiday. Reach out via any channel below.</p>
+<div class="c-item">
+<div class="c-icon"><i class="bi bi-geo-alt"></i></div>
+<div>
+<h6>Our Office</h6>
+<p>Door no. 93, 1, 3rd Cross St, D Block, Annanagar East, Chennai, TN 600102</p>
+</div>
+</div>
+<div class="c-item">
+<div class="c-icon"><i class="bi bi-telephone"></i></div>
+<div>
+<h6>Call Us</h6>
+<p>+91 98765 43210</p>
+</div>
+</div>
+<div class="c-item">
+<div class="c-icon"><i class="bi bi-envelope"></i></div>
+<div>
+<h6>Email</h6>
+<p>hello@wanderlust.travel</p>
+</div>
+</div>
+<div class="c-item">
+<div class="c-icon"><i class="bi bi-clock"></i></div>
+<div>
+<h6>Working Hours</h6>
+<p>Mon-Sun: 12:00 AM-12:00 PM</p>
+</div>
+</div>
+</div>
+<div class="form-card">
+<h4><i class="bi bi-calendar2-check me-2" style="color:var(--gold);"></i>Book Now / Enquire</h4>
+<form id="bookingForm" novalidate>
+<div class="form-row">
+<div>
+<label class="form-label" for="contactName">Full Name <span style="color:red;">*</span></label>
+<input type="text" id="contactName" class="form-control" placeholder="e.g. Max Verstappen" autocomplete="name"/>
+<div class="invalid-feedback"></div>
+</div>
+<div>
+<label class="form-label" for="contactEmail">Email Address <span style="color:red;">*</span></label>
+<input type="email" id="contactEmail" class="form-control" placeholder="e.g. verstappen@example.com" autocomplete="email"/>
+<div class="invalid-feedback"></div>
+</div>
+</div>
+<div class="form-row">
+<div>
+<label class="form-label" for="contactPhone">Phone Number <span style="color:red;">*</span></label>
+<input type="tel" id="contactPhone" class="form-control" placeholder="+91 1234567890" autocomplete="tel"/>
+<div class="invalid-feedback"></div>
+</div>
+<div>
+<label class="form-label" for="contactDestination">Preferred Destination <span style="color:red;">*</span></label>
+<select id="contactDestination" class="form-select">
+<option value="">-- Select a destination --</option>
+<option value="santorini">Santorini, Greece</option>
+<option value="bali">Bali, Indonesia</option>
+<option value="paris">Paris, France</option>
+<option value="maldives">Maldives</option>
+<option value="swiss">Swiss Alps, Switzerland</option>
+<option value="india">Golden Triangle, India</option>
+<option value="other">Other / Not sure yet</option>
+</select>
+<div class="invalid-feedback"></div>
+</div>
+</div>
+<div class="form-row">
+<div>
+<label class="form-label" for="travellerCount">Number of Travellers</label>
+<select id="travellerCount" class="form-select">
+<option value="1">1 Person</option>
+<option value="2" selected>2 People</option>
+<option value="3-4">3-4 People</option>
+<option value="5+">5+ People (Group)</option>
+</select>
+</div>
+<div>
+<label class="form-label" for="travelDate">Preferred Travel Date</label>
+<input type="date" id="travelDate" class="form-control"/>
+</div>
+</div>
+<div class="form-group">
+<label class="form-label" for="contactMessage">Message / Special Requests <span style="color:red;">*</span></label>
+<textarea id="contactMessage" class="form-control" rows="4" placeholder="Tell us about your dream trip, budget, special requirements..."></textarea>
+<div class="invalid-feedback"></div>
+</div>
+<button type="submit" class="btn-submit"><i class="bi bi-send me-2"></i>Send Enquiry</button>
+<div id="formSuccess">Thank you! Your enquiry has been received. Our team will contact you within 24 hours.</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+<footer>
+<div class="footer-inner">
+<div>
+<div class="f-brand"><i class="bi bi-compass"></i> Wanderlust</div>
+<p class="f-desc">We craft extraordinary travel experiences for curious souls.</p>
+<div class="socials">
+<a href="#" class="s-link"><i class="bi bi-facebook"></i></a>
+<a href="#" class="s-link"><i class="bi bi-instagram"></i></a>
+<a href="#" class="s-link"><i class="bi bi-twitter-x"></i></a>
+<a href="#" class="s-link"><i class="bi bi-youtube"></i></a>
+</div>
+</div>
+<div>
+<p class="f-head">Quick Links</p>
+<ul class="f-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="packages.html">Packages</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+</ul>
+</div>
+<div>
+<p class="f-head">Services</p>
+<ul class="f-links">
+<li><a href="services.html">Flight Booking</a></li>
+<li><a href="services.html">Hotel Stays</a></li>
+<li><a href="services.html">Guided Tours</a></li>
+<li><a href="services.html">Visa Help</a></li>
+</ul>
+</div>
+<div>
+<p class="f-head">Contact Us</p>
+<p style="color:rgba(255,255,255,0.5);font-size:0.88rem;line-height:1.85;">
+<i class="bi bi-geo-alt-fill" style="color:var(--gold);"></i> Annanagar East, Chennai, TN 600102<br>
+<i class="bi bi-telephone-fill" style="color:var(--gold);"></i> +91 98765 43210<br>
+<i class="bi bi-envelope-fill" style="color:var(--gold);"></i> hello@wanderlust.travel
+</p>
+</div>
+</div>
+<div class="f-bottom">
+<span>© 2007 Wanderlust Travel Agency. All rights reserved.</span>
+<span><a href="#">Privacy</a> &nbsp;·&nbsp; <a href="#">Terms</a></span>
+</div>
+</footer>
+<script>
+function showErr(el, msg) {
+el.classList.add('is-invalid');
+const fb = el.nextElementSibling;
+if (fb && fb.classList.contains('invalid-feedback')) fb.textContent = msg;
+}
+function clearErr(el) { el.classList.remove('is-invalid'); }
+function validEmail(v) { return /^[a-zA-Z0-9._+-]+@gmail\.com$/.test(v); }
+function validPhone(v) { return /^[\+]?[\d\s\-\(\)]{10,15}$/.test(v) && v.replace(/\D/g,'').length >= 10; }
+function validName(v) { return /^[a-zA-Z\s]{2,}$/.test(v.trim()); }
+function validDate(v) {
+if (!v) return true; 
+const chosen = new Date(v);
+const today = new Date(); today.setHours(0,0,0,0);
+return chosen >= today;
+}
+function validateField(f) {
+const v = f.value.trim(), id = f.id;
+if (id === 'contactName') {
+if (!v || v.length < 2)           { showErr(f, 'Enter your full name (at least 2 characters).'); return false; }
+if (!/^[a-zA-Z\s]+$/.test(v))     { showErr(f, 'Name must contain only letters and spaces.'); return false; }
+}
+if (id === 'contactEmail') {
+if (!v)                            { showErr(f, 'Email address is required.'); return false; }
+if (!validEmail(v))                { showErr(f, 'Only Gmail addresses are accepted (e.g. name@gmail.com).'); return false; }
+}
+if (id === 'contactPhone') {
+if (!v)                            { showErr(f, 'Phone number is required.'); return false; }
+if (!validPhone(v))                { showErr(f, 'Enter a valid phone number (10–15 digits).'); return false; }
+}
+if (id === 'contactDestination' && !v) { showErr(f, 'Please select a destination.'); return false; }
+if (id === 'travelDate' && v && !validDate(v)) { showErr(f, 'Travel date cannot be in the past.'); return false; }
+if (id === 'contactMessage' && v.length < 10)  { showErr(f, 'Message must be at least 10 characters.'); return false; }
+clearErr(f); return true;
+}
+const form = document.getElementById('bookingForm');
+const dateInput = document.getElementById('travelDate');
+if (dateInput) {
+const today = new Date().toISOString().split('T')[0];
+dateInput.min = today;
+}
+form.querySelectorAll('.form-control,.form-select').forEach(f => {
+f.addEventListener('input',  () => validateField(f));
+f.addEventListener('change', () => validateField(f));
+f.addEventListener('blur',   () => validateField(f));
+});
+form.addEventListener('submit', e => {
+e.preventDefault();
+const fields = form.querySelectorAll('.form-control,.form-select');
+let ok = true;
+fields.forEach(f => { if (!validateField(f)) ok = false; });
+if (ok) {
+document.getElementById('formSuccess').style.display = 'block';
+setTimeout(() => {
+form.reset();
+fields.forEach(f => f.classList.remove('is-invalid'));
+document.getElementById('formSuccess').style.display = 'none';
+}, 4000);
+} 
+else {
+const first = form.querySelector('.is-invalid');
+if (first) { first.scrollIntoView({ behavior: 'smooth', block: 'center' }); first.focus(); }
+}
+});
+</script>
+<style>
+@media(max-width:800px){
+section .container > div { grid-template-columns:1fr !important; }
+}
+</style>
+</body>
+</html>
